@@ -7,18 +7,28 @@ const sogliaAllarme = 15;
 
 /*
   QUALE METODO? (una risposta per ogni domanda della traccia)
-  Voglio:
-  Metodo:
-  Restituisce:
+  Voglio: un controllo del consumo dei Kwh giornaliero e che mi segnali i giorni dive ho sulerato i 15kwh
+  Metodo: utilizzo filter
+  Restituisce: mi restituisce il giorno con il cosumo e l'indicazione dell allarme
 
   STEPS
-  1 -
-  2 -
-  3 -
+  1 - creo una nuova costante dove richiamo i consumiKwh
+  2 - gli dico che per ogni giorno mi deve controllare il consumo
+  3 - se il valore del cosumo supera il valore di 15 mi deve restituire "consumo alto"
+  4 - altrimenti restituisce il giorno e il cosumo
+  nota (ovviamete il gionro deve partire dall 1 e non da 0 quindi +1)
+
 */
 
 // # Il tuo codice
-
+consumiKwh.forEach((consumo, indice) => {
+  const giorno = indice + 1;
+  if (consumo > sogliaAllarme) {
+    console.warn(`Giorno: ${giorno} ${consumo} Kwh, consumo alto!`)
+  } else {
+    console.log(`Giorno: ${giorno} consumo ${consumo} Kwh`)
+  }
+})
 
 // # Le prove: una riga di console.log per ogni caso di "Come verifichi"
 

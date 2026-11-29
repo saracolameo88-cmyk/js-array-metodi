@@ -17,7 +17,9 @@ const votiEsami = [24, 28, 17, 30, 15];
 */
 
 // # Il tuo codice
+const primoEsameNonSuperato = votiEsami.find((voto) => voto < 18);
 
 
 // # Le prove: una riga di console.log per ogni caso di "Come verifichi"
 
+console.log(primoEsameNonSuperato);

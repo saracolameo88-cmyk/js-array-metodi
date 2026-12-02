@@ -8,16 +8,27 @@ const stelleRecensioni = [5, 3, 4, 5, 2, 5, 1, 4];
   QUALE METODO? (una risposta per ogni domanda della traccia)
   Voglio:
   Metodo:
-  Restituisce:
+  Restituisce: un valore numerico
 
   STEPS
   1 -
   2 -
-  3 -
+  3 -.lenght
 */
 
 // # Il tuo codice
-
-
+const recensioniMigliori = stelleRecensioni.filter((recensione) => {
+  return recensione >= 4
+}
+);
+const recensionePiuDiQuattro = stelleRecensioni.filter((recensione) => {
+  return recensione > 4
+}
+);
 // # Le prove: una riga di console.log per ogni caso di "Come verifichi"
 
+console.log(recensioniMigliori);
+console.log(`recensioni migliori: ${recensioniMigliori.length}`);
+
+console.log(recensionePiuDiQuattro);
+console.log(`recensioni top: ${recensionePiuDiQuattro.length}`);

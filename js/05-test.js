@@ -17,7 +17,9 @@ const esitiTest = [true, true, false, true];
 */
 
 // # Il tuo codice
-
+const tuttiSuperati = esitiTest.every((test) => test === true);
+const testFalliti = esitiTest.some((test) => test !== true);
 
 // # Le prove: una riga di console.log per ogni caso di "Come verifichi"
-
+console.log(tuttiSuperati);
+console.log(testFalliti);

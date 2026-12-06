@@ -17,7 +17,10 @@ const temperatureMedie = [3.5, 1.2, -0.8, 2.1, 4, -2.3, 0.5];
 */
 
 // # Il tuo codice
-
+const temperaturaSottoZero = temperatureMedie.some((temperatura) => temperatura < 0);
+const quantiGiorniSottoZero = temperatureMedie.filter((temperatura) => temperatura < 0).length;
 
 // # Le prove: una riga di console.log per ogni caso di "Come verifichi"
 
+console.log(temperatureMedie);
+console.log(`durante la settimana la temperatura è scesa sotto lo zero? "${temperaturaSottoZero}", e quanti giorni? " ${quantiGiorniSottoZero} gironi"`);

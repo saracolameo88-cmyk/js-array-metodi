@@ -18,7 +18,16 @@ const oreLavorate = [8, 7.5, 9, 6, 8.25];
 */
 
 // # Il tuo codice
+const minutiDiLavoro = oreLavorate.map((ore) => {
+  return ore * 60;
+});
+minutiDiLavoro.forEach((minuti, indice) => {
+  console.log(`${giorniSettimana[indice]}: ${minuti} minuti`);
+});
 
+let totaleMinuti = 0;
+minutiDiLavoro.forEach((totale) => { totaleMinuti += totale });
 
 // # Le prove: una riga di console.log per ogni caso di "Come verifichi"
-
+console.log(`Totale: ${totaleMinuti} minuti`);
+console.log(minutiDiLavoro);

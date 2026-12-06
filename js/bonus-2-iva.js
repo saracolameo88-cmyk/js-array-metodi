@@ -17,7 +17,14 @@ const prezziSupermercato = [1.2, 3.5, 0.99, 12, 2.49];
 */
 
 // # Il tuo codice
+const prezziConIva = prezziSupermercato.map((prezzo) => prezzo * 1.22);
 
+let totale = 0;
+prezziConIva.forEach((prezzo) => {
+  totale += prezzo
+  console.log(prezzo.toFixed(2))
+});
 
 // # Le prove: una riga di console.log per ogni caso di "Come verifichi"
 
+console.log(`totale ${totale.toFixed(2)} euro`);

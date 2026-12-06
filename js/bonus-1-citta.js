@@ -17,7 +17,10 @@ const elencoCitta = ['Roma', 'New York', 'Milano', 'Los Angeles', 'Napoli'];
 */
 
 // # Il tuo codice
-
+const cittaConDoppiaParola = elencoCitta.some((nome) => nome.includes(' '));
+const cittaConSpazio = elencoCitta.filter((nome) => nome.includes(' '));
 
 // # Le prove: una riga di console.log per ogni caso di "Come verifichi"
 
+console.log(cittaConDoppiaParola);
+console.log(cittaConSpazio);

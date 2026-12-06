@@ -17,7 +17,7 @@ const votiTrentesimi = [18, 24, 27, 30, 21];
 */
 
 // # Il tuo codice
-
+const votiDecimi = votiTrentesimi.map((voto) => voto / 3);
 
 // # Le prove: una riga di console.log per ogni caso di "Come verifichi"
-
+console.log(votiDecimi);
